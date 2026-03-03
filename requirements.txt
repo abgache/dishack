@@ -4,3 +4,4 @@ pyautogui
 discord.py
 colorama
 selenium
+python-dotenv

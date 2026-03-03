@@ -1,3 +1,4 @@
 @echo off
-pip install -r req.txt
-python dishack.py
+pip install -r requirements.txt
+cls
+python main.py
