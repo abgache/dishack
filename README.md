@@ -1,5 +1,7 @@
 # Dishack V1.3
 
+# This project is decaped, im soon recreating it, I actually do not recommend using it.
+
 --------------------
 
 # Disclaimer
